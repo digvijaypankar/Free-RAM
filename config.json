@@ -1,0 +1,26 @@
+{
+    "auto_boost_enabled": true,
+    "auto_boost_threshold": 75.0,
+    "cooldown_seconds": 60,
+    "check_interval_seconds": 3.0,
+    "excluded_processes": [
+        "chrome.exe",
+        "msedge.exe",
+        "firefox.exe",
+        "steam.exe",
+        "code.exe"
+    ],
+    "clean_categories_enabled": [
+        "user_temp",
+        "win_temp",
+        "win_prefetch",
+        "update_cache",
+        "thumbnails",
+        "crash_dumps",
+        "shader_cache"
+    ],
+    "start_minimized": true,
+    "run_at_startup": true,
+    "theme": "dark",
+    "log_history_limit": 100
+}
